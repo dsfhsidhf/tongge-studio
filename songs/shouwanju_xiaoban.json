@@ -1,0 +1,547 @@
+{
+  "schema": "tongge.song/v1",
+  "meta": {
+    "id": "shouwanju_xiaoban",
+    "title": "收玩具歌",
+    "scene": "收玩具",
+    "sceneType": "一日流程",
+    "ageBand": "小班",
+    "phase": "过渡",
+    "mood": "欢快",
+    "targetDurationSec": 30,
+    "styleId": "lv-dong-cao",
+    "composer": "作曲组",
+    "lyricist": "教研组",
+    "version": "1.0"
+  },
+  "music": {
+    "key": "C",
+    "mode": "major",
+    "timeSig": [
+      2,
+      4
+    ],
+    "bpm": 96,
+    "rangeTarget": {
+      "low": "C4",
+      "high": "A4"
+    },
+    "sections": [
+      {
+        "name": "A1",
+        "bars": 6
+      },
+      {
+        "name": "A2",
+        "bars": 6
+      },
+      {
+        "name": "B",
+        "bars": 6
+      },
+      {
+        "name": "A3",
+        "bars": 6
+      }
+    ],
+    "melody": [
+      {
+        "bar": 1,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "玩",
+        "accent": true
+      },
+      {
+        "bar": 1,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "具"
+      },
+      {
+        "bar": 1,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "要"
+      },
+      {
+        "bar": 2,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "回"
+      },
+      {
+        "bar": 3,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "家"
+      },
+      {
+        "bar": 4,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "轻",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 4,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "轻"
+      },
+      {
+        "bar": 5,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 5,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "回"
+      },
+      {
+        "bar": 6,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "架"
+      },
+      {
+        "bar": 7,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "积",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 7,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "木"
+      },
+      {
+        "bar": 8,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "放"
+      },
+      {
+        "bar": 9,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 9,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "好"
+      },
+      {
+        "bar": 10,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 10,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "汽"
+      },
+      {
+        "bar": 11,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "车"
+      },
+      {
+        "bar": 11,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "停"
+      },
+      {
+        "bar": 12,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "下"
+      },
+      {
+        "bar": 13,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "咚",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 13,
+        "beat": 1.5,
+        "deg": 6,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "咚"
+      },
+      {
+        "bar": 13,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 14,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "进"
+      },
+      {
+        "bar": 15,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "去"
+      },
+      {
+        "bar": 16,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 16,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 17,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "真"
+      },
+      {
+        "bar": 17,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "棒"
+      },
+      {
+        "bar": 18,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "呀"
+      },
+      {
+        "bar": 19,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "玩",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 19,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "具"
+      },
+      {
+        "bar": 19,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "要"
+      },
+      {
+        "bar": 20,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "回"
+      },
+      {
+        "bar": 21,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "家"
+      },
+      {
+        "bar": 22,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "轻",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 22,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "轻"
+      },
+      {
+        "bar": 23,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 23,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "回"
+      },
+      {
+        "bar": 24,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "架"
+      }
+    ],
+    "chords": [
+      {
+        "bar": 1,
+        "roman": "I"
+      },
+      {
+        "bar": 2,
+        "roman": "I"
+      },
+      {
+        "bar": 3,
+        "roman": "V"
+      },
+      {
+        "bar": 4,
+        "roman": "I"
+      },
+      {
+        "bar": 5,
+        "roman": "V"
+      },
+      {
+        "bar": 6,
+        "roman": "I"
+      },
+      {
+        "bar": 7,
+        "roman": "I"
+      },
+      {
+        "bar": 8,
+        "roman": "V"
+      },
+      {
+        "bar": 9,
+        "roman": "I"
+      },
+      {
+        "bar": 10,
+        "roman": "I"
+      },
+      {
+        "bar": 11,
+        "roman": "I"
+      },
+      {
+        "bar": 12,
+        "roman": "V"
+      },
+      {
+        "bar": 13,
+        "roman": "IV"
+      },
+      {
+        "bar": 14,
+        "roman": "IV"
+      },
+      {
+        "bar": 15,
+        "roman": "V"
+      },
+      {
+        "bar": 16,
+        "roman": "I"
+      },
+      {
+        "bar": 17,
+        "roman": "IV"
+      },
+      {
+        "bar": 18,
+        "roman": "vi"
+      },
+      {
+        "bar": 19,
+        "roman": "I"
+      },
+      {
+        "bar": 20,
+        "roman": "I"
+      },
+      {
+        "bar": 21,
+        "roman": "V"
+      },
+      {
+        "bar": 22,
+        "roman": "I"
+      },
+      {
+        "bar": 23,
+        "roman": "V"
+      },
+      {
+        "bar": 24,
+        "roman": "I"
+      }
+    ]
+  },
+  "accompaniment": {
+    "patternId": "ldc-bounce-2-4",
+    "intensity": 0.9,
+    "metronome": false,
+    "tracks": [
+      "melody",
+      "bass",
+      "chord",
+      "perc"
+    ]
+  },
+  "lyricLines": [
+    {
+      "line": 1,
+      "text": "玩具要回家",
+      "action": "（双手把玩具抱在胸前，像抱小宝宝）"
+    },
+    {
+      "line": 2,
+      "text": "轻轻放回架",
+      "action": "（把玩具轻轻放到身边的架/筐里，手掌轻按一下）"
+    },
+    {
+      "line": 3,
+      "text": "积木放放好",
+      "action": "（把积木一块一块放整齐，原地不动）"
+    },
+    {
+      "line": 4,
+      "text": "小汽车停下",
+      "action": "（把小汽车摆好，手掌轻轻按住表示「停」）"
+    },
+    {
+      "line": 5,
+      "text": "咚咚放进去",
+      "action": "（把玩具放进筐里，配「咚咚」两声）"
+    },
+    {
+      "line": 6,
+      "text": "小手真棒呀",
+      "action": "（竖起大拇指，点点头）"
+    },
+    {
+      "line": 7,
+      "text": "玩具要回家",
+      "action": "（同句1）"
+    },
+    {
+      "line": 8,
+      "text": "轻轻放回架",
+      "action": "（同句2）"
+    }
+  ],
+  "teachingTips": [
+    {
+      "text": "A 段重复两次（第 7–8 句回 A）：第二遍力度别落下，保持明亮。",
+      "playRelevant": true
+    },
+    {
+      "text": "句5「咚咚」两个音要短促干脆（像玩具落筐），别拖成长音。",
+      "playRelevant": true
+    }
+  ],
+  "notes": "【原创声明】旋律为原创，未引用、未模仿任何现有儿歌的可识别旋律动机；判重粒度「连续 4 音以上音程轮廓」，与参考曲库 0 命中。曲风：lv-dong-cao（律动操，2/4 强拍落点、短促重复）；结构 A1(1–6) A2(7–12) B(13–18) A3(19–24)，A3 与 A1 旋律逐音相同（纯重复段）。每句小节数全曲统一：3 小节/句（接口 v1.4 允许 1–4 小节/句，按拍数统一）。实际音域 C4–A4（MIDI 60–69），五声音阶（1 2 3 5 6，无 4/7）；最大跳进 5 半音（纯四度），级进占比 77%，八分音符 6 个（15%，均为句内快速经过、无句尾八分）。时长 24×2÷96×60=30.00s（目标 30s，误差 +0.0%）。旋律指纹（相邻音程半音）：-2,+2,+3,+0,+0,+0,-3,-2,-2,+4,-2,+0,+2,+0,+0,-2,+5,+0,+0,+2,+0,-2,+0,+0,-3,+0,+5,-2,-3,+0,-2,+2,+3,+0,+0,+0,-3,-2,-2。伴奏型 ldc-bounce-2-4，intensity 0.9（欢快档换型，与曲风默认 ldc-strong-2-4 不同属预期，validator 记 1 条 WARN）。动作说明：收玩具为过渡环节，全曲动作在座位/原地完成（拿起—放入—拍手），无跑动；本曲为器乐主旋律版 + 教师跟唱，不含人声合成。"
+}

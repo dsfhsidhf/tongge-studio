@@ -1,0 +1,390 @@
+{
+  "schema": "tongge.age_rules/v1",
+  "version": "v1.5",
+  "date": "2026-11-11",
+  "owner": "教研组",
+  "source": "docs/AGE_RULES.md",
+  "pitchMapping": {
+    "tonicMidi": {
+      "C": 60,
+      "D": 62,
+      "E": 64,
+      "F": 65,
+      "G": 67,
+      "A": 69,
+      "B": 71
+    },
+    "majorStep": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      9,
+      11
+    ],
+    "minorStep": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8,
+      10
+    ],
+    "formula": "midi = tonicMidi[key] + step[mode][deg-1] + 12*oct",
+    "oct0Deg1Is": "第 4 八度主音（C 调即 C4=60）"
+  },
+  "durationFormula": {
+    "beatsPerBar": {
+      "2/4": 2,
+      "3/4": 3,
+      "4/4": 4,
+      "6/8": 2
+    },
+    "seconds": "totalBars * beatsPerBar / bpm * 60",
+    "tolerance": 0.15,
+    "note": "6/8 每小节按 2 个主拍（附点四分）计，bpm 指附点四分/分钟"
+  },
+  "bpmExceptionByStyleId": {
+    "yao-lan": {
+      "bpmMin": 60,
+      "bpmMax": 78,
+      "appliesToAllBands": true
+    }
+  },
+  "bands": {
+    "小班": {
+      "ageYears": [
+        3,
+        4
+      ],
+      "rangeMidiLow": 60,
+      "rangeMidiHigh": 69,
+      "rangeNameLow": "C4",
+      "rangeNameHigh": "A4",
+      "maxRangeSemitones": 9,
+      "maxLeapSemitones": 7,
+      "consecutiveLeapRunMax": 1,
+      "maxTopNoteBeats": 1.0,
+      "durationSecMin": 25.5,
+      "durationSecMax": 45,
+      "targetDurationSecWhitelist": [
+        30,
+        45
+      ],
+      "barsMin": 8,
+      "barsMax": 41,
+      "minNoteBeats": 0.5,
+      "lyricCharsMin": 4,
+      "lyricCharsMax": 6,
+      "linesMin": 4,
+      "linesMax": 8,
+      "requireRepeatSection": true,
+      "bpmMin": 80,
+      "bpmMax": 110,
+      "keyWhitelist": [
+        "C",
+        "F",
+        "G"
+      ],
+      "sectionsMin": 2,
+      "sectionsMax": 4,
+      "lastSectionSameAsFirst": true,
+      "totalCharsMin": 16,
+      "totalCharsMax": 48,
+      "allowedDurValues": [
+        0.5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "sixteenthMaxRatio": 0.0,
+      "noAdjacentSixteenth": true,
+      "syncopationMaxCount": 0,
+      "modeWhitelist": [
+        "major"
+      ],
+      "timeSigWhitelist": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "cadenceDegAllowed": [
+        1,
+        3,
+        5
+      ],
+      "finalCadenceDeg": 1,
+      "repeatLineMin": 2,
+      "reduplicationMin": 2,
+      "abstractWordMax": 0,
+      "newWordMax": 0,
+      "rhymeLineRatioMin": 0.5,
+      "teachingMinutesMin": 8,
+      "teachingMinutesMax": 12,
+      "actionForbiddenKeywords": [
+        "跑",
+        "追",
+        "冲",
+        "爬",
+        "滚",
+        "翻",
+        "跳下",
+        "跳高",
+        "跳远",
+        "旋转",
+        "转圈",
+        "举起",
+        "背起",
+        "抱跑",
+        "抢",
+        "推",
+        "拉倒",
+        "爬高",
+        "单脚站",
+        "倒立",
+        "扔"
+      ]
+    },
+    "中班": {
+      "ageYears": [
+        4,
+        5
+      ],
+      "rangeMidiLow": 60,
+      "rangeMidiHigh": 72,
+      "rangeNameLow": "C4",
+      "rangeNameHigh": "C5",
+      "maxRangeSemitones": 12,
+      "maxLeapSemitones": 9,
+      "consecutiveLeapRunMax": 2,
+      "maxTopNoteBeats": 2.0,
+      "durationSecMin": 38.25,
+      "durationSecMax": 75,
+      "targetDurationSecWhitelist": [
+        45,
+        60
+      ],
+      "barsMin": 12,
+      "barsMax": 69,
+      "minNoteBeats": 0.25,
+      "lyricCharsMin": 5,
+      "lyricCharsMax": 7,
+      "linesMin": 8,
+      "linesMax": 12,
+      "requireRepeatSection": true,
+      "bpmMin": 80,
+      "bpmMax": 120,
+      "keyWhitelist": [
+        "C",
+        "F",
+        "G",
+        "D"
+      ],
+      "sectionsMin": 3,
+      "sectionsMax": 4,
+      "lastSectionSameAsFirst": false,
+      "totalCharsMin": 40,
+      "totalCharsMax": 84,
+      "allowedDurValues": [
+        0.25,
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        4
+      ],
+      "sixteenthMaxRatio": 0.1,
+      "noAdjacentSixteenth": true,
+      "syncopationMaxCount": 2,
+      "modeWhitelist": [
+        "major"
+      ],
+      "timeSigWhitelist": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "cadenceDegAllowed": [
+        1,
+        3,
+        5
+      ],
+      "finalCadenceDeg": 1,
+      "repeatLineMin": 1,
+      "reduplicationMin": 1,
+      "abstractWordMax": 1,
+      "newWordMax": 2,
+      "rhymeLineRatioMin": 0.75,
+      "teachingMinutesMin": 10,
+      "teachingMinutesMax": 15,
+      "actionForbiddenKeywords": [
+        "跑",
+        "追",
+        "冲",
+        "爬",
+        "滚",
+        "翻",
+        "跳下",
+        "跳高",
+        "跳远",
+        "旋转",
+        "转圈",
+        "举起",
+        "背起",
+        "抱跑",
+        "抢",
+        "推",
+        "拉倒",
+        "爬高",
+        "单脚站",
+        "倒立",
+        "扔"
+      ]
+    },
+    "大班": {
+      "ageYears": [
+        5,
+        6
+      ],
+      "rangeMidiLow": 60,
+      "rangeMidiHigh": 74,
+      "rangeNameLow": "C4",
+      "rangeNameHigh": "D5",
+      "maxRangeSemitones": 14,
+      "maxLeapSemitones": 9,
+      "consecutiveLeapRunMax": 3,
+      "maxTopNoteBeats": 99.0,
+      "durationSecMin": 51,
+      "durationSecMax": 120,
+      "targetDurationSecWhitelist": [
+        60,
+        90,
+        120
+      ],
+      "barsMin": 19,
+      "barsMax": 130,
+      "minNoteBeats": 0.25,
+      "lyricCharsMin": 6,
+      "lyricCharsMax": 8,
+      "linesMin": 12,
+      "linesMax": 16,
+      "requireRepeatSection": true,
+      "bpmMin": 90,
+      "bpmMax": 130,
+      "keyWhitelist": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "sectionsMin": 3,
+      "sectionsMax": 5,
+      "lastSectionSameAsFirst": false,
+      "totalCharsMin": 72,
+      "totalCharsMax": 128,
+      "allowedDurValues": [
+        0.25,
+        0.5,
+        0.75,
+        1,
+        1.5,
+        2,
+        3,
+        4
+      ],
+      "sixteenthMaxRatio": 0.15,
+      "noAdjacentSixteenth": true,
+      "syncopationMaxRatio": 0.25,
+      "modeWhitelist": [
+        "major",
+        "minor"
+      ],
+      "timeSigWhitelist": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "cadenceDegAllowed": [
+        1,
+        3,
+        5
+      ],
+      "finalCadenceDeg": 1,
+      "repeatLineMin": 1,
+      "reduplicationMin": 0,
+      "abstractWordMax": 2,
+      "newWordMax": 3,
+      "rhymeLineRatioMin": 0.75,
+      "teachingMinutesMin": 15,
+      "teachingMinutesMax": 20,
+      "actionForbiddenKeywords": [
+        "跑",
+        "追",
+        "冲",
+        "爬",
+        "滚",
+        "翻",
+        "跳下",
+        "跳高",
+        "跳远",
+        "旋转",
+        "转圈",
+        "举起",
+        "背起",
+        "抱跑",
+        "抢",
+        "推",
+        "拉倒",
+        "爬高",
+        "单脚站",
+        "倒立",
+        "扔"
+      ]
+    }
+  },
+  "lyricCountRule": {
+    "charsFunction": "text 去掉标点（，。！？、,.!? 及空白）后的字符数；action 字段不计入",
+    "lineToNoteBinding": "chars(lyricLines[i].text) == 该句对应带字音符数（melody[].lyric != \"-\"）",
+    "cadenceLocator": "按 lyricLines 顺序累计字数，第 (前缀和) 个带字音符即该句句尾音"
+  },
+  "note": "本文件是唯一校验依据；由 维护者 从教研组《年龄适配规则表_v1.md》§七 原样提取，禁止手改数字而不留记录。",
+  "extractedFrom": "docs/AGE_RULES.md §七（v1.5）"
+}

@@ -1,0 +1,547 @@
+{
+  "schema": "tongge.song/v1",
+  "meta": {
+    "id": "xishou_xiaoban",
+    "title": "洗手歌",
+    "scene": "洗手",
+    "sceneType": "一日流程",
+    "ageBand": "小班",
+    "phase": "过渡",
+    "mood": "欢快",
+    "targetDurationSec": 30,
+    "styleId": "lv-dong-cao",
+    "composer": "作曲组",
+    "lyricist": "教研组",
+    "version": "1.0"
+  },
+  "music": {
+    "key": "C",
+    "mode": "major",
+    "timeSig": [
+      2,
+      4
+    ],
+    "bpm": 96,
+    "rangeTarget": {
+      "low": "C4",
+      "high": "A4"
+    },
+    "sections": [
+      {
+        "name": "A1",
+        "bars": 6
+      },
+      {
+        "name": "A2",
+        "bars": 6
+      },
+      {
+        "name": "B",
+        "bars": 6
+      },
+      {
+        "name": "A3",
+        "bars": 6
+      }
+    ],
+    "melody": [
+      {
+        "bar": 1,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "哗",
+        "accent": true
+      },
+      {
+        "bar": 1,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "啦"
+      },
+      {
+        "bar": 2,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "哗"
+      },
+      {
+        "bar": 2,
+        "beat": 2.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "啦"
+      },
+      {
+        "bar": 3,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 4,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "洗",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 4,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "洗"
+      },
+      {
+        "bar": 5,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小"
+      },
+      {
+        "bar": 5,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 6,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 7,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 7,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "心"
+      },
+      {
+        "bar": 8,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "搓"
+      },
+      {
+        "bar": 8,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "搓"
+      },
+      {
+        "bar": 9,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "热"
+      },
+      {
+        "bar": 10,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 10,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "背"
+      },
+      {
+        "bar": 11,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "擦"
+      },
+      {
+        "bar": 11,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一"
+      },
+      {
+        "bar": 12,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "擦"
+      },
+      {
+        "bar": 13,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "指",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 13,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "缝"
+      },
+      {
+        "bar": 14,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "洗"
+      },
+      {
+        "bar": 14,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一"
+      },
+      {
+        "bar": 15,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "洗"
+      },
+      {
+        "bar": 16,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 16,
+        "beat": 2.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 17,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "顶"
+      },
+      {
+        "bar": 17,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "呱"
+      },
+      {
+        "bar": 18,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "呱"
+      },
+      {
+        "bar": 19,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "哗",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 19,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "啦"
+      },
+      {
+        "bar": 20,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "哗"
+      },
+      {
+        "bar": 20,
+        "beat": 2.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "啦"
+      },
+      {
+        "bar": 21,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 22,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "洗",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 22,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "洗"
+      },
+      {
+        "bar": 23,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小"
+      },
+      {
+        "bar": 23,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 24,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      }
+    ],
+    "chords": [
+      {
+        "bar": 1,
+        "roman": "I"
+      },
+      {
+        "bar": 2,
+        "roman": "IV"
+      },
+      {
+        "bar": 3,
+        "roman": "V"
+      },
+      {
+        "bar": 4,
+        "roman": "I"
+      },
+      {
+        "bar": 5,
+        "roman": "V"
+      },
+      {
+        "bar": 6,
+        "roman": "I"
+      },
+      {
+        "bar": 7,
+        "roman": "I"
+      },
+      {
+        "bar": 8,
+        "roman": "V"
+      },
+      {
+        "bar": 9,
+        "roman": "I"
+      },
+      {
+        "bar": 10,
+        "roman": "I"
+      },
+      {
+        "bar": 11,
+        "roman": "I"
+      },
+      {
+        "bar": 12,
+        "roman": "V"
+      },
+      {
+        "bar": 13,
+        "roman": "I"
+      },
+      {
+        "bar": 14,
+        "roman": "IV"
+      },
+      {
+        "bar": 15,
+        "roman": "vi"
+      },
+      {
+        "bar": 16,
+        "roman": "I"
+      },
+      {
+        "bar": 17,
+        "roman": "V"
+      },
+      {
+        "bar": 18,
+        "roman": "V"
+      },
+      {
+        "bar": 19,
+        "roman": "I"
+      },
+      {
+        "bar": 20,
+        "roman": "IV"
+      },
+      {
+        "bar": 21,
+        "roman": "V"
+      },
+      {
+        "bar": 22,
+        "roman": "I"
+      },
+      {
+        "bar": 23,
+        "roman": "V"
+      },
+      {
+        "bar": 24,
+        "roman": "I"
+      }
+    ]
+  },
+  "accompaniment": {
+    "patternId": "ldc-strong-2-4",
+    "intensity": 0.88,
+    "metronome": false,
+    "tracks": [
+      "melody",
+      "bass",
+      "chord",
+      "perc"
+    ]
+  },
+  "lyricLines": [
+    {
+      "line": 1,
+      "text": "哗啦哗啦啦",
+      "action": "（在教师看护下打开水龙头，双手淋湿）"
+    },
+    {
+      "line": 2,
+      "text": "洗洗小手啦",
+      "action": "（手心相对，搓一搓）"
+    },
+    {
+      "line": 3,
+      "text": "手心搓搓热",
+      "action": "（继续搓手心，搓到微微发热）"
+    },
+    {
+      "line": 4,
+      "text": "手背擦一擦",
+      "action": "（手背交给另一只手心，擦一擦）"
+    },
+    {
+      "line": 5,
+      "text": "指缝洗一洗",
+      "action": "（十指交叉，洗洗指缝）"
+    },
+    {
+      "line": 6,
+      "text": "小手顶呱呱",
+      "action": "（竖起大拇指，点点头）"
+    },
+    {
+      "line": 7,
+      "text": "哗啦哗啦啦",
+      "action": "（用清水淋一淋，洗掉泡泡）"
+    },
+    {
+      "line": 8,
+      "text": "洗洗小手啦",
+      "action": "（关上水龙头，甩甩小手）"
+    }
+  ],
+  "teachingTips": [
+    {
+      "text": "全曲只有四分与二分：不加八分、不加附点，一加切分小班就抢拍。",
+      "playRelevant": true
+    },
+    {
+      "text": "句6「顶」是全曲唯一 5 度跳进（C4→G4）：力度收一点，别落重音，孩子会喊。",
+      "playRelevant": true
+    }
+  ],
+  "notes": "【原创声明】旋律为原创，未引用、未模仿任何现有儿歌的可识别旋律动机；与现有儿歌比对以「连续 4 音以上音程轮廓」为判重粒度，本曲未命中。曲风：lv-dong-cao；一句 3 小节（5 字配 6 拍：4 个四分 + 1 个二分长音收句）；A1(1–6) A2(7–12) B(13–18) A3(19–24)，A3 与 A1 旋律逐音相同（歌词也相同，纯重复段）。每句小节数全曲统一：3 小节/句。实际音域 C4–A4（MIDI 60–69），最大跳进 7 半音（纯五度），级进占比 77%；时长 24×2÷96×60=30.00s（目标 30s，误差 +0.0%）。旋律指纹（相邻音程半音）：+3,+0,+2,-2,+0,+0,-3,-2,-2,+0,+2,+2,-2,+2,+0,-2,+2,+3,+0,+0,+0,+2,-2,-3,+0,-4,+7,+0,+0,-3,+3,+0,+2,-2,+0,+0,-3,-2,-2。伴奏型 ldc-strong-2-4；律动操：强拍落点、同音/级进为主，动作词在重拍；A 段 5 声骨架轻快，B 段「顶呱呱」用一次 5 度跳进提亮（教研组 §1.9 允许）。另：本曲为器乐主旋律版 + 教师跟唱，不含人声合成。"
+}

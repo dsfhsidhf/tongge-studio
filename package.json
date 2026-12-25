@@ -1,0 +1,16 @@
+{
+  "name": "tongge-studio",
+  "version": "1.0.0",
+  "description": "童声工坊：幼儿园作曲助手（开源 POC）——场景 → 适龄儿歌：song.json 规则校验 + MIDI / WAV / 简谱 / 歌词卡 / 教唱卡。附 DSH Agent preset。",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": "dsfhsidhf",
+  "repository": { "type": "git", "url": "https://github.com/dsfhsidhf/tongge-studio.git" },
+  "homepage": "https://github.com/dsfhsidhf/tongge-studio#readme",
+  "bugs": { "url": "https://github.com/dsfhsidhf/tongge-studio/issues" },
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "kindergarten", "children-song", "music-composition", "agent-preset"],
+  "files": ["engine", "songs", "screenshots", "examples", "docs", "dsh", "index.js", "README.md", "README.en.md", "LICENSE", "LICENSE-CONTENT.md", "CHANGELOG.md", "requirements.txt"],
+  "engines": { "dsh": ">=0.3.0-rc.5" },
+  "dsh": { "bundle": { "patch": "./dsh/cordis.patch.yml" } }
+}

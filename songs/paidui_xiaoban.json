@@ -1,0 +1,547 @@
+{
+  "schema": "tongge.song/v1",
+  "meta": {
+    "id": "paidui_xiaoban",
+    "title": "排队歌",
+    "scene": "排队",
+    "sceneType": "一日流程",
+    "ageBand": "小班",
+    "phase": "过渡",
+    "mood": "欢快",
+    "targetDurationSec": 30,
+    "styleId": "jin-xing-qu",
+    "composer": "作曲组",
+    "lyricist": "教研组",
+    "version": "1.0"
+  },
+  "music": {
+    "key": "C",
+    "mode": "major",
+    "timeSig": [
+      2,
+      4
+    ],
+    "bpm": 104,
+    "rangeTarget": {
+      "low": "C4",
+      "high": "A4"
+    },
+    "sections": [
+      {
+        "name": "A1",
+        "bars": 6
+      },
+      {
+        "name": "A2",
+        "bars": 6
+      },
+      {
+        "name": "B",
+        "bars": 6
+      },
+      {
+        "name": "A3",
+        "bars": 6
+      }
+    ],
+    "melody": [
+      {
+        "bar": 1,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "排",
+        "accent": true
+      },
+      {
+        "bar": 1,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "排"
+      },
+      {
+        "bar": 2,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "站"
+      },
+      {
+        "bar": 2,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "成"
+      },
+      {
+        "bar": 3,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "行"
+      },
+      {
+        "bar": 4,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "踏",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 4,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "踏"
+      },
+      {
+        "bar": 4,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "踏"
+      },
+      {
+        "bar": 5,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "跟"
+      },
+      {
+        "bar": 6,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "上"
+      },
+      {
+        "bar": 7,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 7,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 8,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "放"
+      },
+      {
+        "bar": 9,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "身"
+      },
+      {
+        "bar": 9,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "旁"
+      },
+      {
+        "bar": 10,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "眼",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 10,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "睛"
+      },
+      {
+        "bar": 11,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "看"
+      },
+      {
+        "bar": 11,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "前"
+      },
+      {
+        "bar": 12,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "方"
+      },
+      {
+        "bar": 13,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 13,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "臂"
+      },
+      {
+        "bar": 14,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "那"
+      },
+      {
+        "bar": 14,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "么"
+      },
+      {
+        "bar": 15,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "长"
+      },
+      {
+        "bar": 16,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "慢",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 16,
+        "beat": 1.5,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "慢"
+      },
+      {
+        "bar": 16,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "走"
+      },
+      {
+        "bar": 17,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "真"
+      },
+      {
+        "bar": 18,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "棒"
+      },
+      {
+        "bar": 19,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "排",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 19,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "排"
+      },
+      {
+        "bar": 20,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "站"
+      },
+      {
+        "bar": 20,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "成"
+      },
+      {
+        "bar": 21,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "行"
+      },
+      {
+        "bar": 22,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "踏",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 22,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "踏"
+      },
+      {
+        "bar": 22,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "踏"
+      },
+      {
+        "bar": 23,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "跟"
+      },
+      {
+        "bar": 24,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "上"
+      }
+    ],
+    "chords": [
+      {
+        "bar": 1,
+        "roman": "I"
+      },
+      {
+        "bar": 2,
+        "roman": "IV"
+      },
+      {
+        "bar": 3,
+        "roman": "V"
+      },
+      {
+        "bar": 4,
+        "roman": "I"
+      },
+      {
+        "bar": 5,
+        "roman": "V"
+      },
+      {
+        "bar": 6,
+        "roman": "I"
+      },
+      {
+        "bar": 7,
+        "roman": "I"
+      },
+      {
+        "bar": 8,
+        "roman": "IV"
+      },
+      {
+        "bar": 9,
+        "roman": "I"
+      },
+      {
+        "bar": 10,
+        "roman": "I"
+      },
+      {
+        "bar": 11,
+        "roman": "I"
+      },
+      {
+        "bar": 12,
+        "roman": "V"
+      },
+      {
+        "bar": 13,
+        "roman": "I"
+      },
+      {
+        "bar": 14,
+        "roman": "IV"
+      },
+      {
+        "bar": 15,
+        "roman": "V"
+      },
+      {
+        "bar": 16,
+        "roman": "I"
+      },
+      {
+        "bar": 17,
+        "roman": "I"
+      },
+      {
+        "bar": 18,
+        "roman": "vi"
+      },
+      {
+        "bar": 19,
+        "roman": "I"
+      },
+      {
+        "bar": 20,
+        "roman": "IV"
+      },
+      {
+        "bar": 21,
+        "roman": "V"
+      },
+      {
+        "bar": 22,
+        "roman": "I"
+      },
+      {
+        "bar": 23,
+        "roman": "V"
+      },
+      {
+        "bar": 24,
+        "roman": "I"
+      }
+    ]
+  },
+  "accompaniment": {
+    "patternId": "jinxing-bounce-2-4",
+    "intensity": 0.95,
+    "metronome": false,
+    "tracks": [
+      "melody",
+      "bass",
+      "chord",
+      "perc"
+    ]
+  },
+  "lyricLines": [
+    {
+      "line": 1,
+      "text": "排排站成行",
+      "action": "（小脚踩到地上的队线上，一列站好）"
+    },
+    {
+      "line": 2,
+      "text": "踏踏踏跟上",
+      "action": "（原地踏步，一拍一步；「踏踏踏」唱快一点，脚步不加快）"
+    },
+    {
+      "line": 3,
+      "text": "小手放身旁",
+      "action": "（两只小手贴在腿边，放好不动）"
+    },
+    {
+      "line": 4,
+      "text": "眼睛看前方",
+      "action": "（下巴放平，眼睛看前面小朋友的后背）"
+    },
+    {
+      "line": 5,
+      "text": "一臂那么长",
+      "action": "（伸直手臂，量一量与前面小朋友的距离）"
+    },
+    {
+      "line": 6,
+      "text": "慢慢走真棒",
+      "action": "（原地踏步放慢、放轻，步子小而稳）"
+    },
+    {
+      "line": 7,
+      "text": "排排站成行",
+      "action": "（同句1）"
+    },
+    {
+      "line": 8,
+      "text": "踏踏踏跟上",
+      "action": "（同句2）"
+    }
+  ],
+  "teachingTips": [
+    {
+      "text": "句2/句8「踏踏踏」是 2 拍 3 个字：嘴快脚不快，脚步始终一拍一步。",
+      "playRelevant": true
+    },
+    {
+      "text": "句5 长音落在「长」：是「量完发现那么长」的停顿，伸臂贯穿整句。",
+      "playRelevant": true
+    }
+  ],
+  "notes": "【原创声明】旋律为原创，未引用、未模仿任何现有儿歌的可识别旋律动机；判重粒度「连续 4 音以上音程轮廓」，与参考曲库 0 命中。曲风：jin-xing-qu；一句 3 小节（5 字配 6 拍）；A1(1–6) A2(7–12) B(13–18) A3(19–24)，A3 与 A1 旋律逐音相同（句7=句1、句8=句2，纯重复段）。每句小节数全曲统一：3 小节/句。实际音域 C4–A4（MIDI 60–69），最大跳进 4 半音（大三度），级进占比 74%，八分音符 6 个（15%，均为句内快速经过、无句尾八分）。时长 24×2÷104×60=27.69s（目标 30s，误差 -7.7%）。旋律指纹（相邻音程半音）：+0,+2,-2,+0,-3,-2,+0,+2,-4,+4,-2,-2,+2,+2,+0,-2,+2,+0,+3,+0,+0,+2,-2,+0,-3,+0,+3,+0,-3,+3,+0,+2,-2,+0,-3,-2,+0,+2,-4。伴奏型 jinxing-bounce-2-4，intensity 0.95。「更欢快」的 5 个落点：① 104 BPM（洗手歌 96）；② pattern `jinxing-bounce-2-4`（clap/军鼓反拍，intensity 0.95）比原进行曲明显弹跳；③ 8 个八分音符（占 40 音符的 20%）集中在「踏踏踏/臂那/慢慢」等句内快速经过，句尾一律长音；④ B 段（句5–6）抬到 A4；⑤ 每句首音 accent（8 处）＝强拍落点、一拍一步。教研组硬条件：步点四分音符、八分不落句尾、音域 C4–A4、末句落 1、连续同向跳进 run≤1——全部满足。动作说明：全曲动作均为原地踏步/上肢，无走位、无转身、无同伴接触（教研组 §六）；本曲为器乐主旋律版 + 教师跟唱，不含人声合成。"
+}

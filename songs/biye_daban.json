@@ -1,0 +1,1211 @@
+{
+  "schema": "tongge.song/v1",
+  "meta": {
+    "id": "biye_daban",
+    "title": "毕业典礼歌",
+    "scene": "毕业典礼",
+    "sceneType": "节日庆典",
+    "ageBand": "大班",
+    "phase": "仪式",
+    "mood": "温暖",
+    "targetDurationSec": 90,
+    "styleId": "he-chang",
+    "composer": "作曲组",
+    "lyricist": "教研组",
+    "version": "1.0"
+  },
+  "music": {
+    "key": "C",
+    "mode": "major",
+    "timeSig": [
+      4,
+      4
+    ],
+    "bpm": 92,
+    "rangeTarget": {
+      "low": "C4",
+      "high": "D5"
+    },
+    "sections": [
+      {
+        "name": "A1",
+        "bars": 8
+      },
+      {
+        "name": "A2",
+        "bars": 8
+      },
+      {
+        "name": "B",
+        "bars": 8
+      },
+      {
+        "name": "A3",
+        "bars": 8
+      }
+    ],
+    "melody": [
+      {
+        "bar": 1,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "穿",
+        "accent": true
+      },
+      {
+        "bar": 1,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "上"
+      },
+      {
+        "bar": 1,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "园"
+      },
+      {
+        "bar": 1,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "服"
+      },
+      {
+        "bar": 2,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "笑"
+      },
+      {
+        "bar": 2,
+        "beat": 2.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "哈"
+      },
+      {
+        "bar": 2,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "哈"
+      },
+      {
+        "bar": 3,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 3,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小"
+      },
+      {
+        "bar": 3,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "胸"
+      },
+      {
+        "bar": 3,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "花"
+      },
+      {
+        "bar": 4,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "戴"
+      },
+      {
+        "bar": 4,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "好"
+      },
+      {
+        "bar": 4,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 5,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "毕",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 5,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "业"
+      },
+      {
+        "bar": 5,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "典"
+      },
+      {
+        "bar": 5,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "礼"
+      },
+      {
+        "bar": 6,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "开"
+      },
+      {
+        "bar": 6,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "始"
+      },
+      {
+        "bar": 6,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 7,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "谢",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 7,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "谢"
+      },
+      {
+        "bar": 7,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "老"
+      },
+      {
+        "bar": 7,
+        "beat": 4.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "师"
+      },
+      {
+        "bar": 8,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "像"
+      },
+      {
+        "bar": 8,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "妈"
+      },
+      {
+        "bar": 8,
+        "beat": 3.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "妈"
+      },
+      {
+        "bar": 9,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 9,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "起"
+      },
+      {
+        "bar": 9,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "唱"
+      },
+      {
+        "bar": 9,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "歌"
+      },
+      {
+        "bar": 10,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一"
+      },
+      {
+        "bar": 10,
+        "beat": 2.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "起"
+      },
+      {
+        "bar": 10,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "画"
+      },
+      {
+        "bar": 11,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 11,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "起"
+      },
+      {
+        "bar": 11,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "游"
+      },
+      {
+        "bar": 11,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "戏"
+      },
+      {
+        "bar": 12,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "过"
+      },
+      {
+        "bar": 12,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "家"
+      },
+      {
+        "bar": 12,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "家"
+      },
+      {
+        "bar": 13,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 13,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "起"
+      },
+      {
+        "bar": 13,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "浇"
+      },
+      {
+        "bar": 13,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "水"
+      },
+      {
+        "bar": 14,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "种"
+      },
+      {
+        "bar": 14,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小"
+      },
+      {
+        "bar": 14,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "花"
+      },
+      {
+        "bar": 15,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "我",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 15,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "们"
+      },
+      {
+        "bar": 15,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一"
+      },
+      {
+        "bar": 15,
+        "beat": 4.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "起"
+      },
+      {
+        "bar": 16,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "长"
+      },
+      {
+        "bar": 16,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "大"
+      },
+      {
+        "bar": 16,
+        "beat": 3.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 17,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1.5,
+        "lyric": "背",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 17,
+        "beat": 2.5,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "上"
+      },
+      {
+        "bar": 17,
+        "beat": 3.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "书"
+      },
+      {
+        "bar": 17,
+        "beat": 4.0,
+        "deg": 1,
+        "oct": 1,
+        "dur": 1,
+        "lyric": "包"
+      },
+      {
+        "bar": 18,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "上"
+      },
+      {
+        "bar": 18,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "学"
+      },
+      {
+        "bar": 18,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 19,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "新",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 19,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "的"
+      },
+      {
+        "bar": 19,
+        "beat": 3.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "教"
+      },
+      {
+        "bar": 19,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "室"
+      },
+      {
+        "bar": 20,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "新"
+      },
+      {
+        "bar": 20,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "的"
+      },
+      {
+        "bar": 20,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "家"
+      },
+      {
+        "bar": 21,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "老",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 21,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "师"
+      },
+      {
+        "bar": 21,
+        "beat": 3.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "老"
+      },
+      {
+        "bar": 21,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "师"
+      },
+      {
+        "bar": 22,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 22,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "心"
+      },
+      {
+        "bar": 22,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "吧"
+      },
+      {
+        "bar": 23,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "挥",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 23,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 23,
+        "beat": 3.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "说"
+      },
+      {
+        "bar": 23,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "声"
+      },
+      {
+        "bar": 24,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "再"
+      },
+      {
+        "bar": 24,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "见"
+      },
+      {
+        "bar": 24,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 25,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "穿",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 25,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "上"
+      },
+      {
+        "bar": 25,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "园"
+      },
+      {
+        "bar": 25,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "服"
+      },
+      {
+        "bar": 26,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "笑"
+      },
+      {
+        "bar": 26,
+        "beat": 2.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "哈"
+      },
+      {
+        "bar": 26,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "哈"
+      },
+      {
+        "bar": 27,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 27,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小"
+      },
+      {
+        "bar": 27,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "胸"
+      },
+      {
+        "bar": 27,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "花"
+      },
+      {
+        "bar": 28,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "戴"
+      },
+      {
+        "bar": 28,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "好"
+      },
+      {
+        "bar": 28,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 29,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "毕",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 29,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "业"
+      },
+      {
+        "bar": 29,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "典"
+      },
+      {
+        "bar": 29,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "礼"
+      },
+      {
+        "bar": 30,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "开"
+      },
+      {
+        "bar": 30,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "始"
+      },
+      {
+        "bar": 30,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "啦"
+      },
+      {
+        "bar": 31,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "谢",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 31,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "谢"
+      },
+      {
+        "bar": 31,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "老"
+      },
+      {
+        "bar": 31,
+        "beat": 4.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "师"
+      },
+      {
+        "bar": 32,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "像"
+      },
+      {
+        "bar": 32,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "妈"
+      },
+      {
+        "bar": 32,
+        "beat": 3.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "妈"
+      }
+    ],
+    "chords": [
+      {
+        "bar": 1,
+        "roman": "I"
+      },
+      {
+        "bar": 2,
+        "roman": "V"
+      },
+      {
+        "bar": 3,
+        "roman": "I"
+      },
+      {
+        "bar": 4,
+        "roman": "V"
+      },
+      {
+        "bar": 5,
+        "roman": "I"
+      },
+      {
+        "bar": 6,
+        "roman": "IV"
+      },
+      {
+        "bar": 7,
+        "roman": "V"
+      },
+      {
+        "bar": 8,
+        "roman": "I"
+      },
+      {
+        "bar": 9,
+        "roman": "I"
+      },
+      {
+        "bar": 10,
+        "roman": "V"
+      },
+      {
+        "bar": 11,
+        "roman": "I"
+      },
+      {
+        "bar": 12,
+        "roman": "V"
+      },
+      {
+        "bar": 13,
+        "roman": "I"
+      },
+      {
+        "bar": 14,
+        "roman": "IV"
+      },
+      {
+        "bar": 15,
+        "roman": "V"
+      },
+      {
+        "bar": 16,
+        "roman": "I"
+      },
+      {
+        "bar": 17,
+        "roman": "I"
+      },
+      {
+        "bar": 18,
+        "roman": "IV"
+      },
+      {
+        "bar": 19,
+        "roman": "I"
+      },
+      {
+        "bar": 20,
+        "roman": "I"
+      },
+      {
+        "bar": 21,
+        "roman": "vi"
+      },
+      {
+        "bar": 22,
+        "roman": "I"
+      },
+      {
+        "bar": 23,
+        "roman": "I"
+      },
+      {
+        "bar": 24,
+        "roman": "V"
+      },
+      {
+        "bar": 25,
+        "roman": "I"
+      },
+      {
+        "bar": 26,
+        "roman": "V"
+      },
+      {
+        "bar": 27,
+        "roman": "I"
+      },
+      {
+        "bar": 28,
+        "roman": "V"
+      },
+      {
+        "bar": 29,
+        "roman": "I"
+      },
+      {
+        "bar": 30,
+        "roman": "IV"
+      },
+      {
+        "bar": 31,
+        "roman": "V"
+      },
+      {
+        "bar": 32,
+        "roman": "I"
+      }
+    ]
+  },
+  "accompaniment": {
+    "patternId": "hechang-pad-4-4",
+    "intensity": 0.66,
+    "metronome": false,
+    "tracks": [
+      "melody",
+      "bass",
+      "chord",
+      "perc"
+    ]
+  },
+  "lyricLines": [
+    {
+      "line": 1,
+      "text": "穿上园服笑哈哈",
+      "action": "（整理园服，站直，笑一笑）"
+    },
+    {
+      "line": 2,
+      "text": "小小胸花戴好啦",
+      "action": "（摸摸胸前的小胸花）"
+    },
+    {
+      "line": 3,
+      "text": "毕业典礼开始啦",
+      "action": "（双手向前打开，做「开始」的手势）"
+    },
+    {
+      "line": 4,
+      "text": "谢谢老师像妈妈",
+      "action": "（向老师鞠躬）"
+    },
+    {
+      "line": 5,
+      "text": "一起唱歌一起画",
+      "action": "（做唱歌、画画的动作）"
+    },
+    {
+      "line": 6,
+      "text": "一起游戏过家家",
+      "action": "（双手抱一抱，做抱娃娃的样子）"
+    },
+    {
+      "line": 7,
+      "text": "一起浇水种小花",
+      "action": "（蹲下，做浇水动作）"
+    },
+    {
+      "line": 8,
+      "text": "我们一起长大啦",
+      "action": "（慢慢站起来，双手向上伸展）"
+    },
+    {
+      "line": 9,
+      "text": "背上书包上学啦",
+      "action": "（做背书包的动作）"
+    },
+    {
+      "line": 10,
+      "text": "新的教室新的家",
+      "action": "（双手向前打开，表示欢迎）"
+    },
+    {
+      "line": 11,
+      "text": "老师老师放心吧",
+      "action": "（拍拍胸口，点点头）"
+    },
+    {
+      "line": 12,
+      "text": "挥手说声再见啦",
+      "action": "（挥手，左右各一次）"
+    },
+    {
+      "line": 13,
+      "text": "穿上园服笑哈哈",
+      "action": "（同句1）"
+    },
+    {
+      "line": 14,
+      "text": "小小胸花戴好啦",
+      "action": "（同句2）"
+    },
+    {
+      "line": 15,
+      "text": "毕业典礼开始啦",
+      "action": "（同句3）"
+    },
+    {
+      "line": 16,
+      "text": "谢谢老师像妈妈",
+      "action": "（向老师鞠躬，保持 1 拍）"
+    }
+  ],
+  "teachingTips": [
+    {
+      "text": "B 段末句落 5 是半终止、不是结束：别做渐慢收尾，留力接 A3 回主音。",
+      "playRelevant": true
+    },
+    {
+      "text": "第 17 小节「包」到 C5 是全曲最高音：伴奏别加厚，让孩子用自己的音量。",
+      "playRelevant": true
+    }
+  ],
+  "notes": "【原创声明】旋律为原创，未引用、未模仿任何现有儿歌的可识别旋律动机；与现有儿歌比对以「连续 4 音以上音程轮廓」为判重粒度，本曲未命中。曲风：he-chang；一句 2 小节（7 字配 8 拍：6 个四分 + 收句 1 个二分长音）；A1(1–8) A2(9–16) B(17–24) A3(25–32)，A2 与 A1 旋律逐音相同（换词），A3 与 A1 逐音相同。每句小节数全曲统一：2 小节/句。实际音域 C4–C5（MIDI 60–72），最大跳进 7 半音（纯五度），级进占比 80%；时长 32×4÷92×60=83.48s（目标 90s，误差 -7.2%）。旋律指纹（相邻音程半音）：+2,+2,+0,+3,+2,-2,+0,+0,-3,+0,-2,+2,+0,+0,+0,+3,+0,+2,-2,+0,+0,+0,-3,-2,-2,+2,-2,+0,+2,+2,+0,+3,+2,-2,+0,+0,-3,+0,-2,+2,+0,+0,+0,+3,+0,+2,-2,+0,+0,+0,-3,-2,-2,+2,-2,+7,+0,+2,+3,-3,-2,+0,+0,+0,+2,-2,+0,-3,+0,+0,+3,+2,-2,-3,+3,+0,+0,+0,+2,-2,-3,-2,+5,-7,+2,+2,+0,+3,+2,-2,+0,+0,-3,+0,-2,+2,+0,+0,+0,+3,+0,+2,-2,+0,+0,+0,-3,-2,-2,+2,-2。伴奏型 hechang-pad-4-4；合唱/仪式：4/4 方正句幅 + 长音收句，A 段「上扬—回落」好记；B 段音区抬到 C5 做高潮（第 9 句附点推动），第 12 句落 5 悬置，A3 回落主音收束（末音 1）。另：本曲为器乐主旋律版 + 教师跟唱，不含人声合成。"
+}

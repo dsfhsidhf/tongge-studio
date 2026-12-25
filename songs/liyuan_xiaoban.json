@@ -1,0 +1,515 @@
+{
+  "schema": "tongge.song/v1",
+  "meta": {
+    "id": "liyuan_xiaoban",
+    "title": "离园道别歌",
+    "scene": "离园道别",
+    "sceneType": "一日流程",
+    "ageBand": "小班",
+    "phase": "过渡",
+    "mood": "温暖",
+    "targetDurationSec": 45,
+    "styleId": "min-yao",
+    "composer": "作曲组",
+    "lyricist": "教研组",
+    "version": "1.0"
+  },
+  "music": {
+    "key": "C",
+    "mode": "major",
+    "timeSig": [
+      4,
+      4
+    ],
+    "bpm": 96,
+    "rangeTarget": {
+      "low": "C4",
+      "high": "A4"
+    },
+    "sections": [
+      {
+        "name": "A1",
+        "bars": 4
+      },
+      {
+        "name": "A2",
+        "bars": 4
+      },
+      {
+        "name": "B",
+        "bars": 4
+      },
+      {
+        "name": "A3",
+        "bars": 4
+      }
+    ],
+    "melody": [
+      {
+        "bar": 1,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "玩",
+        "accent": true
+      },
+      {
+        "bar": 1,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "具"
+      },
+      {
+        "bar": 1,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "收"
+      },
+      {
+        "bar": 1,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "收"
+      },
+      {
+        "bar": 2,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 4,
+        "lyric": "好"
+      },
+      {
+        "bar": 3,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "背",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 3,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "上"
+      },
+      {
+        "bar": 3,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小"
+      },
+      {
+        "bar": 4,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "书"
+      },
+      {
+        "bar": 4,
+        "beat": 3.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "包"
+      },
+      {
+        "bar": 5,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 5,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "书"
+      },
+      {
+        "bar": 5,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "包"
+      },
+      {
+        "bar": 5,
+        "beat": 4.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "抱"
+      },
+      {
+        "bar": 6,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 4,
+        "lyric": "抱"
+      },
+      {
+        "bar": 7,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "老",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 7,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "师"
+      },
+      {
+        "bar": 7,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "对"
+      },
+      {
+        "bar": 8,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "我"
+      },
+      {
+        "bar": 8,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "笑"
+      },
+      {
+        "bar": 9,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 9,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 9,
+        "beat": 3.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "挥"
+      },
+      {
+        "bar": 9,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "得"
+      },
+      {
+        "bar": 10,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 4,
+        "lyric": "高"
+      },
+      {
+        "bar": 11,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "明",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 11,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "天"
+      },
+      {
+        "bar": 11,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "早"
+      },
+      {
+        "bar": 12,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "早"
+      },
+      {
+        "bar": 12,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "到"
+      },
+      {
+        "bar": 13,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "玩",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 13,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "具"
+      },
+      {
+        "bar": 13,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "收"
+      },
+      {
+        "bar": 13,
+        "beat": 4.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "收"
+      },
+      {
+        "bar": 14,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 4,
+        "lyric": "好"
+      },
+      {
+        "bar": 15,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "背",
+        "accent": true,
+        "breath": true
+      },
+      {
+        "bar": 15,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "上"
+      },
+      {
+        "bar": 15,
+        "beat": 4.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小"
+      },
+      {
+        "bar": 16,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "书"
+      },
+      {
+        "bar": 16,
+        "beat": 3.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "包"
+      }
+    ],
+    "chords": [
+      {
+        "bar": 1,
+        "roman": "I"
+      },
+      {
+        "bar": 2,
+        "roman": "V"
+      },
+      {
+        "bar": 3,
+        "roman": "I"
+      },
+      {
+        "bar": 4,
+        "roman": "I"
+      },
+      {
+        "bar": 5,
+        "roman": "I"
+      },
+      {
+        "bar": 6,
+        "roman": "I"
+      },
+      {
+        "bar": 7,
+        "roman": "I"
+      },
+      {
+        "bar": 8,
+        "roman": "V"
+      },
+      {
+        "bar": 9,
+        "roman": "IV"
+      },
+      {
+        "bar": 10,
+        "roman": "V"
+      },
+      {
+        "bar": 11,
+        "roman": "I"
+      },
+      {
+        "bar": 12,
+        "roman": "vi"
+      },
+      {
+        "bar": 13,
+        "roman": "I"
+      },
+      {
+        "bar": 14,
+        "roman": "V"
+      },
+      {
+        "bar": 15,
+        "roman": "I"
+      },
+      {
+        "bar": 16,
+        "roman": "I"
+      }
+    ]
+  },
+  "accompaniment": {
+    "patternId": "minyao-4-4",
+    "intensity": 0.62,
+    "metronome": false,
+    "tracks": [
+      "melody",
+      "bass",
+      "chord",
+      "perc"
+    ]
+  },
+  "lyricLines": [
+    {
+      "line": 1,
+      "text": "玩具收收好",
+      "action": "（蹲下把玩具收进筐，慢慢站起来）"
+    },
+    {
+      "line": 2,
+      "text": "背上小书包",
+      "action": "（把书包背上肩，两手抓住肩带）"
+    },
+    {
+      "line": 3,
+      "text": "小书包抱抱",
+      "action": "（双手把书包抱在胸前，抱一抱）"
+    },
+    {
+      "line": 4,
+      "text": "老师对我笑",
+      "action": "（看着老师，露出笑容）"
+    },
+    {
+      "line": 5,
+      "text": "小手挥得高",
+      "action": "（抬起一只手，左右挥动）"
+    },
+    {
+      "line": 6,
+      "text": "明天早早到",
+      "action": "（点点头，拍拍书包）"
+    },
+    {
+      "line": 7,
+      "text": "玩具收收好",
+      "action": "（同句1）"
+    },
+    {
+      "line": 8,
+      "text": "背上小书包",
+      "action": "（同句2）"
+    }
+  ],
+  "teachingTips": [
+    {
+      "text": "4/4 中速：句尾长音不要渐慢，稳定就好——温暖不等于拖慢。",
+      "playRelevant": true
+    },
+    {
+      "text": "A 段重复（第 7–8 句）力度保持，别越唱越弱——道别需要稳稳的收束。",
+      "playRelevant": true
+    }
+  ],
+  "notes": "【原创声明】旋律为原创，未引用、未模仿任何现有儿歌的可识别旋律动机；判重粒度「连续 4 音以上音程轮廓」，与参考曲库 0 命中。曲风：min-yao；一句 2 小节（4/4 下 8 拍，全曲统一；接口 v1.4 允许 1–4 小节/句）；A1(1–4) A2(5–8) B(9–12) A3(13–16)，四段各 2 句等长，A3 与 A1 逐音相同。实际音域 C4–A4（MIDI 60–69），五声音阶（1 2 3 5 6 为主）；最大跳进 7 半音（纯五度），级进占比 77%，八分音符 0 个（0%）。时长 16×4÷96×60=40.00s（目标 45s，误差 -11.1%）。旋律指纹（相邻音程半音）：-2,+2,+3,+0,+0,+0,-3,-2,-2,+4,-2,+2,-2,+2,+0,+0,+3,+0,+0,-3,-2,+7,-2,+0,+0,+0,-3,+0,+0,+0,-2,+2,+3,+0,+0,+0,-3,-2,-2。伴奏型 minyao-4-4，intensity 0.62；民谣分解和弦 + 句尾长音（四分×4 或二分）作呼吸点、不用休止符（引擎 v1 无 rest，R-25 每小节仍填满）；BPM 96 稳定不渐慢、不加 sectionGain，B 段「挥得高」用一次 A4 短音表达挥手的亮色，其余靠级进上下行收束。另：本曲为器乐主旋律版 + 教师跟唱，不含人声合成。"
+}

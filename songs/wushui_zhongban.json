@@ -1,0 +1,835 @@
+{
+  "schema": "tongge.song/v1",
+  "meta": {
+    "id": "wushui_zhongban",
+    "title": "午睡摇篮曲",
+    "scene": "午睡",
+    "sceneType": "一日流程",
+    "ageBand": "中班",
+    "phase": "午睡",
+    "mood": "安静",
+    "targetDurationSec": 60,
+    "styleId": "yao-lan",
+    "composer": "作曲组",
+    "lyricist": "教研组",
+    "version": "1.0"
+  },
+  "music": {
+    "key": "C",
+    "mode": "major",
+    "timeSig": [
+      3,
+      4
+    ],
+    "bpm": 66,
+    "rangeTarget": {
+      "low": "C4",
+      "high": "C5"
+    },
+    "sections": [
+      {
+        "name": "A1",
+        "bars": 6
+      },
+      {
+        "name": "A2",
+        "bars": 6
+      },
+      {
+        "name": "B",
+        "bars": 6
+      },
+      {
+        "name": "A3",
+        "bars": 6
+      }
+    ],
+    "melody": [
+      {
+        "bar": 1,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小"
+      },
+      {
+        "bar": 1,
+        "beat": 1.5,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "枕"
+      },
+      {
+        "bar": 1,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "头"
+      },
+      {
+        "bar": 1,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "软"
+      },
+      {
+        "bar": 2,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "绵"
+      },
+      {
+        "bar": 2,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "绵"
+      },
+      {
+        "bar": 3,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 3,
+        "beat": 1.5,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "花"
+      },
+      {
+        "bar": 3,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "被"
+      },
+      {
+        "bar": 3,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "盖"
+      },
+      {
+        "bar": 4,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "盖"
+      },
+      {
+        "bar": 4,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "严"
+      },
+      {
+        "bar": 5,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "闭",
+        "breath": true
+      },
+      {
+        "bar": 5,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "上"
+      },
+      {
+        "bar": 5,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "眼"
+      },
+      {
+        "bar": 5,
+        "beat": 3.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "睡"
+      },
+      {
+        "bar": 6,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "得"
+      },
+      {
+        "bar": 6,
+        "beat": 2.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "甜"
+      },
+      {
+        "bar": 7,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 7,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "手"
+      },
+      {
+        "bar": 7,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "儿"
+      },
+      {
+        "bar": 7,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 8,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "身"
+      },
+      {
+        "bar": 8,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "边"
+      },
+      {
+        "bar": 9,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 9,
+        "beat": 1.5,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "脚"
+      },
+      {
+        "bar": 9,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "丫"
+      },
+      {
+        "bar": 9,
+        "beat": 3.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "盖"
+      },
+      {
+        "bar": 10,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "里"
+      },
+      {
+        "bar": 10,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "面"
+      },
+      {
+        "bar": 11,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "慢",
+        "breath": true
+      },
+      {
+        "bar": 11,
+        "beat": 1.5,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "慢"
+      },
+      {
+        "bar": 11,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "呼"
+      },
+      {
+        "bar": 11,
+        "beat": 3.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "吸"
+      },
+      {
+        "bar": 12,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "睡"
+      },
+      {
+        "bar": 12,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "得"
+      },
+      {
+        "bar": 12,
+        "beat": 2.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "安"
+      },
+      {
+        "bar": 13,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 13,
+        "beat": 1.5,
+        "deg": 1,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "月"
+      },
+      {
+        "bar": 13,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "亮"
+      },
+      {
+        "bar": 13,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "挂"
+      },
+      {
+        "bar": 14,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "窗"
+      },
+      {
+        "bar": 14,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "前"
+      },
+      {
+        "bar": 15,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 15,
+        "beat": 1.5,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "星"
+      },
+      {
+        "bar": 15,
+        "beat": 2.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "星"
+      },
+      {
+        "bar": 15,
+        "beat": 3.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "眨"
+      },
+      {
+        "bar": 16,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "眨"
+      },
+      {
+        "bar": 16,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "眼"
+      },
+      {
+        "bar": 17,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "梦",
+        "breath": true
+      },
+      {
+        "bar": 17,
+        "beat": 1.5,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "里"
+      },
+      {
+        "bar": 17,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "花"
+      },
+      {
+        "bar": 17,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "开"
+      },
+      {
+        "bar": 18,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一"
+      },
+      {
+        "bar": 18,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "片"
+      },
+      {
+        "bar": 18,
+        "beat": 2.5,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1.5,
+        "lyric": "片"
+      },
+      {
+        "bar": 19,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 19,
+        "beat": 1.5,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "枕"
+      },
+      {
+        "bar": 19,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "头"
+      },
+      {
+        "bar": 19,
+        "beat": 3.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "软"
+      },
+      {
+        "bar": 20,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "绵"
+      },
+      {
+        "bar": 20,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "绵"
+      },
+      {
+        "bar": 21,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 21,
+        "beat": 1.5,
+        "deg": 5,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "花"
+      },
+      {
+        "bar": 21,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "被"
+      },
+      {
+        "bar": 21,
+        "beat": 3.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "盖"
+      },
+      {
+        "bar": 22,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "盖"
+      },
+      {
+        "bar": 22,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "严"
+      },
+      {
+        "bar": 23,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "闭",
+        "breath": true
+      },
+      {
+        "bar": 23,
+        "beat": 1.5,
+        "deg": 2,
+        "oct": 0,
+        "dur": 0.5,
+        "lyric": "上"
+      },
+      {
+        "bar": 23,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "眼"
+      },
+      {
+        "bar": 23,
+        "beat": 3.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "睡"
+      },
+      {
+        "bar": 24,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "得"
+      },
+      {
+        "bar": 24,
+        "beat": 2.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "甜"
+      }
+    ],
+    "chords": [
+      {
+        "bar": 1,
+        "roman": "I"
+      },
+      {
+        "bar": 2,
+        "roman": "IV"
+      },
+      {
+        "bar": 3,
+        "roman": "I"
+      },
+      {
+        "bar": 4,
+        "roman": "I"
+      },
+      {
+        "bar": 5,
+        "roman": "V"
+      },
+      {
+        "bar": 6,
+        "roman": "I"
+      },
+      {
+        "bar": 7,
+        "roman": "I"
+      },
+      {
+        "bar": 8,
+        "roman": "I"
+      },
+      {
+        "bar": 9,
+        "roman": "I"
+      },
+      {
+        "bar": 10,
+        "roman": "V"
+      },
+      {
+        "bar": 11,
+        "roman": "vi"
+      },
+      {
+        "bar": 12,
+        "roman": "I"
+      },
+      {
+        "bar": 13,
+        "roman": "I"
+      },
+      {
+        "bar": 14,
+        "roman": "V"
+      },
+      {
+        "bar": 15,
+        "roman": "IV"
+      },
+      {
+        "bar": 16,
+        "roman": "I"
+      },
+      {
+        "bar": 17,
+        "roman": "I"
+      },
+      {
+        "bar": 18,
+        "roman": "V"
+      },
+      {
+        "bar": 19,
+        "roman": "I"
+      },
+      {
+        "bar": 20,
+        "roman": "IV"
+      },
+      {
+        "bar": 21,
+        "roman": "I"
+      },
+      {
+        "bar": 22,
+        "roman": "I"
+      },
+      {
+        "bar": 23,
+        "roman": "V"
+      },
+      {
+        "bar": 24,
+        "roman": "I"
+      }
+    ]
+  },
+  "accompaniment": {
+    "patternId": "yaolan-arpeggio-3-4",
+    "intensity": 0.42,
+    "metronome": false,
+    "tracks": [
+      "melody",
+      "bass",
+      "chord",
+      "perc"
+    ]
+  },
+  "lyricLines": [
+    {
+      "line": 1,
+      "text": "小枕头软绵绵",
+      "action": "（轻轻拍拍小枕头）"
+    },
+    {
+      "line": 2,
+      "text": "小花被盖盖严",
+      "action": "（拉上被子，盖到肩膀）"
+    },
+    {
+      "line": 3,
+      "text": "闭上眼睡得甜",
+      "action": "（闭上眼睛，嘴角放松）"
+    },
+    {
+      "line": 4,
+      "text": "小手儿放身边",
+      "action": "（小手放在身体两侧）"
+    },
+    {
+      "line": 5,
+      "text": "小脚丫盖里面",
+      "action": "（小脚丫伸进被子里）"
+    },
+    {
+      "line": 6,
+      "text": "慢慢呼吸睡得安",
+      "action": "（慢慢吸气、慢慢呼气）"
+    },
+    {
+      "line": 7,
+      "text": "小月亮挂窗前",
+      "action": "（用手指一指窗户那边）"
+    },
+    {
+      "line": 8,
+      "text": "小星星眨眨眼",
+      "action": "（小手在眼前一张一合，像星星眨眼）"
+    },
+    {
+      "line": 9,
+      "text": "梦里花开一片片",
+      "action": "（双手合十贴脸，像在想着花）"
+    },
+    {
+      "line": 10,
+      "text": "小枕头软绵绵",
+      "action": "（同句1）"
+    },
+    {
+      "line": 11,
+      "text": "小花被盖盖严",
+      "action": "（同句2）"
+    },
+    {
+      "line": 12,
+      "text": "闭上眼睡得甜",
+      "action": "（同句3）"
+    }
+  ],
+  "teachingTips": [
+    {
+      "text": "3/4 只落强拍：伴奏不加打击乐、不加附点节奏，音量全程不起伏。",
+      "playRelevant": true
+    },
+    {
+      "text": "句9 弱位起音的附点四分是「收住」不是「强调」：弹到这里继续减弱。",
+      "playRelevant": true
+    }
+  ],
+  "notes": "【原创声明】旋律为原创，未引用、未模仿任何现有儿歌的可识别旋律动机；与现有儿歌比对以「连续 4 音以上音程轮廓」为判重粒度，本曲未命中。曲风：yao-lan；一句 2 小节（6 字配 6 拍；第 6、9 句为 7 字，用八分音符/附点时值补足 7 音 6 拍）；A1(1–6) A2(7–12) B(13–18) A3(19–24)，A3 与 A1 旋律逐音相同。每句小节数全曲统一：2 小节/句。实际音域 C4–A4（MIDI 60–69），最大跳进 3 半音（小三度），级进占比 86%；时长 24×3÷66×60=65.45s（目标 60s，误差 +9.1%）。旋律指纹（相邻音程半音）：+0,+3,+0,+2,-2,+0,+0,-3,+0,-2,+2,+0,-2,+2,-2,+0,-2,+0,+2,+2,+0,+3,+0,+0,+0,-3,-2,+0,+2,+0,+0,-2,+0,+2,-2,-2,+0,+0,+2,+2,+3,+0,+0,+0,+2,+0,-2,-3,+0,+0,+3,+0,+2,-2,+0,-3,+0,+3,+0,+2,-2,+0,+0,-3,+0,-2,+2,+0,-2,+2,-2,+0,-2。伴奏型 yaolan-arpeggio-3-4；摇篮曲：3/4 强—弱—弱轻摆，级进 + 下行收束，句尾长音拖住（换气），最大跳进仅 3 半音（小三度），级进为主；A 段收 1/5，B 段抬高到 A4 做「月光」亮色后落 5 悬置。另：本曲为器乐主旋律版 + 教师跟唱，不含人声合成。"
+}

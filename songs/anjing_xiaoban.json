@@ -1,0 +1,542 @@
+{
+  "schema": "tongge.song/v1",
+  "meta": {
+    "id": "anjing_xiaoban",
+    "title": "安静信号歌",
+    "scene": "安静信号",
+    "sceneType": "班级管理",
+    "ageBand": "小班",
+    "phase": "过渡",
+    "mood": "安静",
+    "targetDurationSec": 30,
+    "styleId": "you-xi-ge",
+    "composer": "作曲组",
+    "lyricist": "教研组",
+    "version": "1.0"
+  },
+  "music": {
+    "key": "C",
+    "mode": "major",
+    "timeSig": [
+      2,
+      4
+    ],
+    "bpm": 88,
+    "rangeTarget": {
+      "low": "C4",
+      "high": "A4"
+    },
+    "sections": [
+      {
+        "name": "A1",
+        "bars": 6
+      },
+      {
+        "name": "A2",
+        "bars": 6
+      },
+      {
+        "name": "B",
+        "bars": 6
+      },
+      {
+        "name": "A3",
+        "bars": 6
+      }
+    ],
+    "melody": [
+      {
+        "bar": 1,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "我"
+      },
+      {
+        "bar": 1,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "们"
+      },
+      {
+        "bar": 2,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "安"
+      },
+      {
+        "bar": 2,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "静"
+      },
+      {
+        "bar": 3,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "静"
+      },
+      {
+        "bar": 4,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "眼",
+        "breath": true
+      },
+      {
+        "bar": 4,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "睛"
+      },
+      {
+        "bar": 5,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "亮"
+      },
+      {
+        "bar": 5,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "晶"
+      },
+      {
+        "bar": 6,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "晶"
+      },
+      {
+        "bar": 7,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 7,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "嘴"
+      },
+      {
+        "bar": 8,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "巴"
+      },
+      {
+        "bar": 8,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "轻"
+      },
+      {
+        "bar": 9,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "轻"
+      },
+      {
+        "bar": 10,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 10,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "耳"
+      },
+      {
+        "bar": 11,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "朵"
+      },
+      {
+        "bar": 11,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "听"
+      },
+      {
+        "bar": 12,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "清"
+      },
+      {
+        "bar": 13,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "小",
+        "breath": true
+      },
+      {
+        "bar": 13,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "手"
+      },
+      {
+        "bar": 14,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 14,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "放"
+      },
+      {
+        "bar": 15,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "平"
+      },
+      {
+        "bar": 16,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "安",
+        "breath": true
+      },
+      {
+        "bar": 16,
+        "beat": 2.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "静"
+      },
+      {
+        "bar": 17,
+        "beat": 1.0,
+        "deg": 6,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "听"
+      },
+      {
+        "bar": 17,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "一"
+      },
+      {
+        "bar": 18,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "听"
+      },
+      {
+        "bar": 19,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "我",
+        "breath": true
+      },
+      {
+        "bar": 19,
+        "beat": 2.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "们"
+      },
+      {
+        "bar": 20,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "安"
+      },
+      {
+        "bar": 20,
+        "beat": 2.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "静"
+      },
+      {
+        "bar": 21,
+        "beat": 1.0,
+        "deg": 5,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "静"
+      },
+      {
+        "bar": 22,
+        "beat": 1.0,
+        "deg": 3,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "眼",
+        "breath": true
+      },
+      {
+        "bar": 22,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "睛"
+      },
+      {
+        "bar": 23,
+        "beat": 1.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "亮"
+      },
+      {
+        "bar": 23,
+        "beat": 2.0,
+        "deg": 2,
+        "oct": 0,
+        "dur": 1,
+        "lyric": "晶"
+      },
+      {
+        "bar": 24,
+        "beat": 1.0,
+        "deg": 1,
+        "oct": 0,
+        "dur": 2,
+        "lyric": "晶"
+      }
+    ],
+    "chords": [
+      {
+        "bar": 1,
+        "roman": "I"
+      },
+      {
+        "bar": 2,
+        "roman": "I"
+      },
+      {
+        "bar": 3,
+        "roman": "V"
+      },
+      {
+        "bar": 4,
+        "roman": "I"
+      },
+      {
+        "bar": 5,
+        "roman": "V"
+      },
+      {
+        "bar": 6,
+        "roman": "I"
+      },
+      {
+        "bar": 7,
+        "roman": "I"
+      },
+      {
+        "bar": 8,
+        "roman": "V"
+      },
+      {
+        "bar": 9,
+        "roman": "I"
+      },
+      {
+        "bar": 10,
+        "roman": "I"
+      },
+      {
+        "bar": 11,
+        "roman": "I"
+      },
+      {
+        "bar": 12,
+        "roman": "V"
+      },
+      {
+        "bar": 13,
+        "roman": "I"
+      },
+      {
+        "bar": 14,
+        "roman": "I"
+      },
+      {
+        "bar": 15,
+        "roman": "V"
+      },
+      {
+        "bar": 16,
+        "roman": "IV"
+      },
+      {
+        "bar": 17,
+        "roman": "IV"
+      },
+      {
+        "bar": 18,
+        "roman": "vi"
+      },
+      {
+        "bar": 19,
+        "roman": "I"
+      },
+      {
+        "bar": 20,
+        "roman": "I"
+      },
+      {
+        "bar": 21,
+        "roman": "V"
+      },
+      {
+        "bar": 22,
+        "roman": "I"
+      },
+      {
+        "bar": 23,
+        "roman": "V"
+      },
+      {
+        "bar": 24,
+        "roman": "I"
+      }
+    ]
+  },
+  "accompaniment": {
+    "patternId": "youxi-call-2-4",
+    "intensity": 0.6,
+    "metronome": false,
+    "tracks": [
+      "melody",
+      "bass",
+      "chord",
+      "perc"
+    ],
+    "sectionGain": {
+      "A3": 0.8
+    }
+  },
+  "lyricLines": [
+    {
+      "line": 1,
+      "text": "我们安静静",
+      "action": "（坐直，两只小手放到腿上，嘴巴轻轻合上）"
+    },
+    {
+      "line": 2,
+      "text": "眼睛亮晶晶",
+      "action": "（睁大眼睛，看向老师）"
+    },
+    {
+      "line": 3,
+      "text": "小嘴巴轻轻",
+      "action": "（伸一根手指轻轻碰一下嘴唇，表示「不说话了」）"
+    },
+    {
+      "line": 4,
+      "text": "小耳朵听清",
+      "action": "（手轻轻碰耳朵，转头朝向声音来处）"
+    },
+    {
+      "line": 5,
+      "text": "小手放放平",
+      "action": "（两只手平平放在腿上，不动）"
+    },
+    {
+      "line": 6,
+      "text": "安静听一听",
+      "action": "（坐直，安静听 3 秒）"
+    },
+    {
+      "line": 7,
+      "text": "我们安静静",
+      "action": "（同句1）"
+    },
+    {
+      "line": 8,
+      "text": "眼睛亮晶晶",
+      "action": "（同句2）"
+    }
+  ],
+  "teachingTips": [
+    {
+      "text": "全曲无打击乐、整体压低：教师轻声是孩子的音量参照，别在伴奏里加鼓。",
+      "playRelevant": true
+    },
+    {
+      "text": "A 段重复时更轻（方向是渐弱）；句6 两个最高音要轻声唱，别唱响。",
+      "playRelevant": true
+    }
+  ],
+  "notes": "【原创声明】旋律为原创，未引用、未模仿任何现有儿歌的可识别旋律动机；判重粒度「连续 4 音以上音程轮廓」，与参考曲库 0 命中。曲风：you-xi-ge；一句 3 小节（接口 v1.4 允许 1–4 小节/句）；A1(1–6) A2(7–12) B(13–18) A3(19–24)，A3 与 A1 逐音相同。实际音域 C4–A4（MIDI 60–69），五声音阶（1 2 3 5 6 为主）；最大跳进 3 半音（小三度），级进占比 79%，八分音符 0 个（0%）。时长 24×2÷88×60=32.73s（目标 30s，误差 +9.1%）。旋律指纹（相邻音程半音）：+0,+3,+0,+0,-3,-2,+0,+0,-2,+0,+2,+0,+2,+0,+0,+0,-2,+2,+3,-3,-2,+2,+0,+3,+0,+2,+0,-2,-3,+0,+0,+3,+0,+0,-3,-2,+0,+0,-2。伴奏型 youxi-call-2-4，intensity 0.6；游戏歌问答体、速度 88（曲风下限）、织体无打击乐：靠「低问—高答」音区对比（A 段中音区，B 段 A4 只用短音）与句内留白替代兴奋度；全曲不标重音；A3 段用 sectionGain=0.8（音频真渐弱，四版音频均生效），方向是渐弱不是渐强。另：本曲为器乐主旋律版 + 教师跟唱，不含人声合成。"
+}

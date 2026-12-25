@@ -1,0 +1,31 @@
+{
+  "schema": "tongge.expected_warns/v1",
+  "note": "预期内的 WARN 注册表。验收时这些 WARN 视为「已知且已决策」，与「新出现的 WARN」分开统计；不参与 PASS/FAIL。新增条目须在决策记录里留依据。",
+  "rules": [
+    {
+      "check": "伴奏型匹配",
+      "reason": "欢快档/特定场景有意换型（如 jinxing-bounce-2-4、ldc-bounce-2-4），与曲风默认型不同属设计选择",
+      "basis": "2026-11-11 排队歌（决策记录 D-05 欢快档）"
+    },
+    {
+      "check": "S-01 非C调",
+      "reason": "F/G/D 调在小/中/大班白名单内，允许使用；仅提示「简谱可能出现低音点」",
+      "basis": "教研组规则表 R-14 keyWhitelist"
+    },
+    {
+      "check": "速度（年龄参考）",
+      "reason": "摇篮曲/仪式类按曲风速度例外放行（yao-lan 60–78）",
+      "basis": "教研组裁决 D-05 第 1 条 bpmExceptionByStyleId"
+    },
+    {
+      "check": "曲风年龄适配",
+      "reason": "进行曲用于小班排队/入场等短促队列场景，已在 styles.json 备注限定 BPM≤110",
+      "basis": "2026-11-11 styles.json jin-xing-qu 备注"
+    },
+    {
+      "check": "教唱提示缺失",
+      "reason": "该曲尚未写 teachingTips（方案 §四.3 缺口），属内容待补，不是旋律问题",
+      "basis": "接口 v1.2 teachingTips"
+    }
+  ]
+}
